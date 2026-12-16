@@ -1,6 +1,6 @@
 ---
 slug: ae49
-authors: Steve Bate <svc-fep@stevebate.net>
+authors: Steve Bate <fep@stevebate.net>
 type: implementation
 status: DRAFT
 discussionsTo: https://github.com/steve-bate/fep-ae49-semantic-routing/issues
